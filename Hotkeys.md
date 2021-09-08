@@ -1,2 +1,3 @@
-U = Toggling prefab placement.
-I = Toggling fixed Vector3 position.
+* U = Toggling prefab placement.
+* I = Toggling fixed position.
+* O = Toggling fixed Rotation.
