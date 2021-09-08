@@ -3,4 +3,4 @@
 * O = Toggling fixed Rotation.
 * J = Toggling random Rotation.
 * K = Toggling fixed Scale.
-* L = Toggling fandom Scale.
+* L = Toggling random Scale.
