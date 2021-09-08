@@ -1,3 +1,4 @@
 * U = Toggling prefab placement.
 * I = Toggling fixed position.
 * O = Toggling fixed Rotation.
+* J = Toggling random Rotation.
