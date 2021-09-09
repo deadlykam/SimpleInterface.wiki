@@ -4,3 +4,5 @@
 * J = Toggling random Rotation.
 * K = Toggling fixed Scale.
 * L = Toggling random Scale.
+* B = Toggling placement limit.
+* N = Resetting the placement counter.
