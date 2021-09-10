@@ -6,3 +6,4 @@
 * L = Toggling random Scale.
 * B = Toggling placement limit.
 * N = Resetting the placement counter.
+* M = Toggling drag.
